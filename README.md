@@ -109,5 +109,4 @@ the tested matrix.
 
 ## License
 
-No open-source license is granted yet. The license choice is the project
-owner's decision and is pending; until then all rights are reserved.
+MIT (see LICENSE).

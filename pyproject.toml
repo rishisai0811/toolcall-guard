@@ -8,8 +8,7 @@ version = "0.1.0"
 description = "At-most-once-attempt guard for LLM-framework tool side effects (CrewAI, LangGraph)"
 readme = "README.md"
 requires-python = ">=3.10,<3.13"
-# No license field on purpose: granting a reuse license is the
-# owner's decision and is pending review. Until then all rights reserved.
+license = {text = "MIT"}
 dependencies = []
 
 [project.optional-dependencies]

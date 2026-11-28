@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "toolcall-guard"
+version = "0.1.0"
+description = "At-most-once-attempt guard for LLM-framework tool side effects (CrewAI, LangGraph)"
+readme = "README.md"
+requires-python = ">=3.10,<3.13"
+# No license field on purpose: granting a reuse license is the
+# owner's decision and is pending review. Until then all rights reserved.
+dependencies = []
+
+[project.optional-dependencies]
+crewai = ["crewai==1.15.45"]
+langgraph = ["langgraph==1.2.24", "langchain-core>=1.7,<2"]
+langchain = ["langchain==1.4.10", "langgraph==1.2.24"]
+test = ["pytest>=8"]
+
+[tool.setuptools.packages.find]
+include = ["toolcall_guard*"]
